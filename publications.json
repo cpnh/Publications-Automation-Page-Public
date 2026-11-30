@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29",
+  "generated": "2026-11-30",
   "count": 57,
   "items": [
     {
@@ -500,7 +500,7 @@
       "date": "2025-05-28",
       "doi": "10.1200/jco.2025.43.16_suppl.e17164",
       "pmid": null,
-      "type": "article",
+      "type": "conference-abstract",
       "link": "https://doi.org/10.1200/jco.2025.43.16_suppl.e17164",
       "sdgs": [],
       "citation": "Arham AB, Srinivasan B, Thomas JE, Ganguly A, Erickson D, Zhao Z, Geisel RE, Chen Z, Barbieri CE, Winkler AC, Scherr DS, Hu JC, Molina AM, Sternberg CN, Tagawa ST, Mehta S, Nanus DM. Prostate specific antigen (PSA) screening from fingerstick blood: Initial validation of a point-of-care (POC) test. Journal of Clinical Oncology. 2025 May 28;43(16_suppl). doi: 10.1200/jco.2025.43.16_suppl.e17164."
