@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30",
+  "generated": "2026-12-01",
   "count": 57,
   "items": [
     {
@@ -115,7 +115,7 @@
     {
       "source": "openalex",
       "title": "Effect of a complementary feeding intervention based on iron- and zinc-biofortified pearl millet on the gut microbiota in 12–18-month-old children: a randomized trial",
-      "authors": "Samantha Lee Huey, Nathaniel L. Cole, Ioanna Pagani, Antonio González, Julia Leigh Finkelstein, Jere D. Haas, Shobha Anand Udipi, Padmini S. Ghugre, Ramesh D. Potdar, Rob D. Knight, Saurabh Mehta",
+      "authors": "Samantha Lee Huey, Nathaniel L. Cole, Ioanna Pagani, Antonio González, Julia Leigh Finkelstein, Jere Douglas Haas, Shobha Anand Udipi, Padmini S. Ghugre, Ramesh D. Potdar, Rob D. Knight, Saurabh Mehta",
       "journal": "Nature Communications",
       "date": "2026-07-30",
       "doi": "10.1038/s41467-026-75674-6",
@@ -335,7 +335,7 @@
     {
       "source": "openalex",
       "title": "A randomized trial of iron- and zinc-biofortified pearl millet-based complementary feeding in children aged 12–18 months living in urban slums",
-      "authors": "Saurabh Mehta, Samantha Lee Huey, Padmini S. Ghugre, Ramesh D. Potdar, Sudha Venkatramanan, Jesse T. Krisher, Caleb J. Ruth, Harsha Chopra, Aparna Thorat, Varsha Thakker, Lynn Johnson, Laura Powis, Yadurshini Raveendran, Kripa Rajagopalan, Jere Douglas Haas, Julia Leigh Finkelstein, Shobha Anand Udipi",
+      "authors": "Saurabh Mehta, Samantha Lee Huey, Padmini S. Ghugre, Ramesh D. Potdar, Sudha Venkatramanan, Jesse T. Krisher, Caleb J. Ruth, Harsha Chopra, Aparna Thorat, Varsha Thakker, Lynn M. Johnson, Laura Powis, Yadurshini Raveendran, Kripa Rajagopalan, Jere Douglas Haas, Julia Leigh Finkelstein, Shobha Anand Udipi",
       "journal": "Clinical Nutrition",
       "date": "2026-02-10",
       "doi": "10.1016/j.clnu.2025.11.002",
@@ -419,7 +419,7 @@
     {
       "source": "openalex",
       "title": "Application of an Ecological Approach to Assessment of Nutrition in School-Aged Children—A Report from the “Biomarkers of Nutrition for Development: Knowledge Indicating Dietary Sufficiency (BOND-KIDS)” Project Working Group 3",
-      "authors": "Saurabh Mehta, Lindsay H. Allen, Regan Lucas Bailey, Carol J. Boushey, Christopher Duggan, Scott E. Crouter, Reina Engle‐Stone, Shah Mohammad Fahim, Kimberlea Gibbs, Erika Hernández, Samantha Lee Huey, Victor Ochieng Owino, Elizabeth Leah Prado, Gabriela V. Proaño, Jennifer S. Savage, Alison Leah Steiber, Babette S Zemel, Daniel J. Raiten",
+      "authors": "Saurabh Mehta, Lindsay H. Allen, Regan Lucas Bailey, Carol J. Boushey, Christopher Duggan, Scott E. Crouter, Reina Engle‐Stone, Shah Mohammad Fahim, Kimberlea Gibbs, Erika Hernández, Samantha Lee Huey, Victor Ochieng Owino, Elizabeth Leah Prado, Gabriela V. Proaño, Jennifer S. Savage, Alison Leah Steiber, Babette S. Zemel, Daniel J. Raiten",
       "journal": "Journal of Nutrition",
       "date": "2025-10-30",
       "doi": "10.1016/j.tjnut.2025.10.030",
@@ -701,7 +701,7 @@
     {
       "source": "openalex",
       "title": "Aflatoxin Contamination in Northern Uganda: A cRCT to Reduce Total Maize Aflatoxin and Aflatoxin B1-Lysine to Prevent Malnutrition",
-      "authors": "Yanlin Ren, Ian Moore, Stacy P. Griswold, Carolyn Van Sant, Daniele Lantagne, Camille Heylen, Edgar Agaba, Regina Brown, Saurabh Mehta, Balaji Srinivasan, Gloria Desire Kayo, Troshbert Mwesigire, Jacqueline Namusalisi, Merry Fitzpatrick, Anastasia Marshak, Marlene Traore Hebie, Hugo De Groote, Patrick Webb, Shibani A. Ghosh",
+      "authors": "Yanlin Ren, Ian G. Moore, Stacy P. Griswold, Carolyn Van Sant, Daniele Lantagne, Camille Heylen, Edgar Agaba, Regina Brown, Saurabh Mehta, Balaji Srinivasan, Gloria Desire Kayo, Troshbert Mwesigire, Jacqueline Namusalisi, Merry Fitzpatrick, Anastasia Marshak, Marlene Traore Hebie, Hugo De Groote, Patrick Webb, Shibani A. Ghosh",
       "journal": "Current Developments in Nutrition",
       "date": "2024-06-29",
       "doi": "10.1016/j.cdnut.2024.102982",
@@ -709,7 +709,7 @@
       "type": "article",
       "link": "https://doi.org/10.1016/j.cdnut.2024.102982",
       "sdgs": [],
-      "citation": "Ren Y, Moore I, Griswold SP, Van Sant C, Lantagne D, Heylen C, Agaba E, Brown R, Mehta S, Srinivasan B, Kayo GD, Mwesigire T, Namusalisi J, Fitzpatrick M, Marshak A, Hebie MT, De Groote H, Webb P, Ghosh SA. Aflatoxin Contamination in Northern Uganda: A cRCT to Reduce Total Maize Aflatoxin and Aflatoxin B1-Lysine to Prevent Malnutrition. Current Developments in Nutrition. 2024 Jun 29;8:102982-102982. doi: 10.1016/j.cdnut.2024.102982."
+      "citation": "Ren Y, Moore IG, Griswold SP, Van Sant C, Lantagne D, Heylen C, Agaba E, Brown R, Mehta S, Srinivasan B, Kayo GD, Mwesigire T, Namusalisi J, Fitzpatrick M, Marshak A, Hebie MT, De Groote H, Webb P, Ghosh SA. Aflatoxin Contamination in Northern Uganda: A cRCT to Reduce Total Maize Aflatoxin and Aflatoxin B1-Lysine to Prevent Malnutrition. Current Developments in Nutrition. 2024 Jun 29;8:102982-102982. doi: 10.1016/j.cdnut.2024.102982."
     },
     {
       "source": "pubmed",
@@ -729,7 +729,7 @@
     {
       "source": "openalex",
       "title": "Surveillance of COVID-19 vaccines: A comprehensive analysis of the first immunization drive in Ecuador",
-      "authors": "Andrea Orellana‐Manzano, Andrea C. Garcia‐Angulo, Fernanda Bertuccez Cordeiro, Diana Carvajal‐Aldaz, Elizabeth Centeno‐Tablante, María José Aguilella Vizcaíno, Sebastián Poveda, Merly Garcia, Carmen Matías-De la Cruz, Derly Andrade-Molina, Mariuxi Mirabá, Saurabh Mehta, Washington Bolivar Cardenas",
+      "authors": "Andrea Orellana‐Manzano, Andrea C. Garcia‐Angulo, Fernanda Bertuccez Cordeiro, Diana Carvajal‐Aldaz, Elizabeth Centeno‐Tablante, María José Aguilella Vizcaíno, Sebastián Poveda, Merly Garcia, Carmen Matías De la Cruz, Derly Andrade-Molina, Mariuxi Mirabá, Saurabh Mehta, Washington Bolivar Cardenas",
       "journal": "Heliyon",
       "date": "2024-03-01",
       "doi": "10.1016/j.heliyon.2024.e27464",
@@ -739,7 +739,7 @@
       "sdgs": [
         3
       ],
-      "citation": "Orellana‐Manzano A, Garcia‐Angulo AC, Cordeiro FB, Carvajal‐Aldaz D, Centeno‐Tablante E, Vizcaíno MJA, Poveda S, Garcia M, la Cruz CMD, Andrade-Molina D, Mirabá M, Mehta S, Cardenas WB. Surveillance of COVID-19 vaccines: A comprehensive analysis of the first immunization drive in Ecuador. Heliyon. 2024 Mar 1;10(6):e27464-e27464. doi: 10.1016/j.heliyon.2024.e27464. PMID: 38509901."
+      "citation": "Orellana‐Manzano A, Garcia‐Angulo AC, Cordeiro FB, Carvajal‐Aldaz D, Centeno‐Tablante E, Vizcaíno MJA, Poveda S, Garcia M, De la Cruz CM, Andrade-Molina D, Mirabá M, Mehta S, Cardenas WB. Surveillance of COVID-19 vaccines: A comprehensive analysis of the first immunization drive in Ecuador. Heliyon. 2024 Mar 1;10(6):e27464-e27464. doi: 10.1016/j.heliyon.2024.e27464. PMID: 38509901."
     },
     {
       "source": "openalex",
