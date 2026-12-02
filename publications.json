@@ -1,7 +1,20 @@
 {
-  "generated": "2026-12-01",
-  "count": 57,
+  "generated": "2026-12-02",
+  "count": 58,
   "items": [
+    {
+      "source": "pubmed",
+      "title": "High Prevalence of Soil-Transmitted Helminth Co-infections in Persons With Tuberculosis in South India.",
+      "authors": "Narasimhan PB, Jain K, Rajkumari N, Dauphinais MR, R JP, Shaikh S, Patel J, Prakash Babu S, Cintron C, Karoly M, Carwile ME, Liu AF, Maloomian K, Locks LM, Mehta S, Sarkar S, Singh UB, Ellner JJ, Salgame P, Heysell SK, Hochberg NS, Lakshminarayanan S, Sinha P",
+      "journal": "Clin Infect Dis",
+      "date": "2026-12-01",
+      "doi": "10.1093/cid/ciag685",
+      "pmid": "43117174",
+      "type": "article",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43117174/",
+      "sdgs": [],
+      "citation": "Narasimhan PB, Jain K, Rajkumari N, Dauphinais MR, R JP, Shaikh S, Patel J, Prakash Babu S, Cintron C, Karoly M, Carwile ME, Liu AF, Maloomian K, Locks LM, Mehta S, Sarkar S, Singh UB, Ellner JJ, Salgame P, Heysell SK, Hochberg NS, Lakshminarayanan S, Sinha P. High Prevalence of Soil-Transmitted Helminth Co-infections in Persons With Tuberculosis in South India. Clin Infect Dis. 2026 Dec 1:ciag685. doi: 10.1093/cid/ciag685. Epub ahead of print. PMID: 43117174."
+    },
     {
       "source": "openalex",
       "title": "A decade‐scale audit of microbiome AI‐readiness",
