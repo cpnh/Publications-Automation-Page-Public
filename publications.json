@@ -1,19 +1,32 @@
 {
-  "generated": "2026-12-02",
-  "count": 58,
+  "generated": "2026-12-03",
+  "count": 59,
   "items": [
     {
-      "source": "pubmed",
-      "title": "High Prevalence of Soil-Transmitted Helminth Co-infections in Persons With Tuberculosis in South India.",
-      "authors": "Narasimhan PB, Jain K, Rajkumari N, Dauphinais MR, R JP, Shaikh S, Patel J, Prakash Babu S, Cintron C, Karoly M, Carwile ME, Liu AF, Maloomian K, Locks LM, Mehta S, Sarkar S, Singh UB, Ellner JJ, Salgame P, Heysell SK, Hochberg NS, Lakshminarayanan S, Sinha P",
-      "journal": "Clin Infect Dis",
+      "source": "openalex",
+      "title": "High Prevalence of Soil-Transmitted Helminth Co-infections in Persons With Tuberculosis in South India",
+      "authors": "Prakash Babu Narasimhan, Komal Jain, Nonika Rajkumari, Madolyn Rose Dauphinais, Jasemina R Priyanga, Sana Shaikh, J Patel, Senbagavalli Prakash Babu, Chelsie Cintron, Meagan Karoly, Madeline E. Carwile, Anne Fan Liu, Kimberly Maloomian, Lindsey Mina Locks, Saurabh Mehta, Sonali Sarkar, Urvashi B Singh, Jerrold J. Ellner, Padmini Salgame, Scott Kirkland Heysell, Natasha S. Hochberg, Subitha Lakshminarayanan, Pranay Sinha",
+      "journal": "Clinical Infectious Diseases",
       "date": "2026-12-01",
       "doi": "10.1093/cid/ciag685",
       "pmid": "43117174",
       "type": "article",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43117174/",
+      "link": "https://doi.org/10.1093/cid/ciag685",
       "sdgs": [],
       "citation": "Narasimhan PB, Jain K, Rajkumari N, Dauphinais MR, R JP, Shaikh S, Patel J, Prakash Babu S, Cintron C, Karoly M, Carwile ME, Liu AF, Maloomian K, Locks LM, Mehta S, Sarkar S, Singh UB, Ellner JJ, Salgame P, Heysell SK, Hochberg NS, Lakshminarayanan S, Sinha P. High Prevalence of Soil-Transmitted Helminth Co-infections in Persons With Tuberculosis in South India. Clin Infect Dis. 2026 Dec 1:ciag685. doi: 10.1093/cid/ciag685. Epub ahead of print. PMID: 43117174."
+    },
+    {
+      "source": "openalex",
+      "title": "Gut microbiome and functional biomarker responses to a zinc-biofortified maize intervention in rural Guatemala: a randomized pilot trial",
+      "authors": "E. Eran Nagar, C. Jackson, A. Y. Adhnitasari, H. Glesener, M. Mazariegos, H. Bar, Saurabh Mehta, L. E. Voth-Gaeddert, E. Tako",
+      "journal": "npj Biofilms and Microbiomes",
+      "date": "2026-12-01",
+      "doi": "10.1038/s41522-026-01194-2",
+      "pmid": null,
+      "type": "article",
+      "link": "https://doi.org/10.1038/s41522-026-01194-2",
+      "sdgs": [],
+      "citation": "Nagar EE, Jackson C, Adhnitasari AY, Glesener H, Mazariegos M, Bar H, Mehta S, Voth-Gaeddert LE, Tako E. Gut microbiome and functional biomarker responses to a zinc-biofortified maize intervention in rural Guatemala: a randomized pilot trial. npj Biofilms and Microbiomes. 2026 Dec 1. doi: 10.1038/s41522-026-01194-2."
     },
     {
       "source": "openalex",
