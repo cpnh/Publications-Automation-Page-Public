@@ -1,20 +1,7 @@
 {
-  "generated": "2026-12-07",
-  "count": 59,
+  "generated": "2026-12-08",
+  "count": 57,
   "items": [
-    {
-      "source": "openalex",
-      "title": "High Prevalence of Soil-Transmitted Helminth Co-infections in Persons With Tuberculosis in South India",
-      "authors": "Prakash Babu Narasimhan, Komal Jain, Nonika Rajkumari, Madolyn Rose Dauphinais, Jasemina R Priyanga, Sana Shaikh, J Patel, Senbagavalli Prakash Babu, Chelsie Cintron, Meagan Karoly, Madeline E. Carwile, Anne Fan Liu, Kimberly Maloomian, Lindsey Mina Locks, Saurabh Mehta, Sonali Sarkar, Urvashi B Singh, Jerrold J. Ellner, Padmini Salgame, Scott Kirkland Heysell, Natasha S. Hochberg, Subitha Lakshminarayanan, Pranay Sinha",
-      "journal": "Clinical Infectious Diseases",
-      "date": "2026-12-01",
-      "doi": "10.1093/cid/ciag685",
-      "pmid": "43117174",
-      "type": "article",
-      "link": "https://doi.org/10.1093/cid/ciag685",
-      "sdgs": [],
-      "citation": "Narasimhan PB, Jain K, Rajkumari N, Dauphinais MR, R JP, Shaikh S, Patel J, Prakash Babu S, Cintron C, Karoly M, Carwile ME, Liu AF, Maloomian K, Locks LM, Mehta S, Sarkar S, Singh UB, Ellner JJ, Salgame P, Heysell SK, Hochberg NS, Lakshminarayanan S, Sinha P. High Prevalence of Soil-Transmitted Helminth Co-infections in Persons With Tuberculosis in South India. Clin Infect Dis. 2026 Dec 1:ciag685. doi: 10.1093/cid/ciag685. Epub ahead of print. PMID: 43117174."
-    },
     {
       "source": "openalex",
       "title": "Gut microbiome and functional biomarker responses to a zinc-biofortified maize intervention in rural Guatemala: a randomized pilot trial",
@@ -27,19 +14,6 @@
       "link": "https://doi.org/10.1038/s41522-026-01194-2",
       "sdgs": [],
       "citation": "Nagar EE, Jackson C, Adhnitasari AY, Glesener H, Mazariegos M, Bar H, Mehta S, Voth-Gaeddert LE, Tako E. Gut microbiome and functional biomarker responses to a zinc-biofortified maize intervention in rural Guatemala: a randomized pilot trial. npj Biofilms and Microbiomes. 2026 Dec 1. doi: 10.1038/s41522-026-01194-2."
-    },
-    {
-      "source": "openalex",
-      "title": "A decade‐scale audit of microbiome AI‐readiness",
-      "authors": "Samuel Degregori, Isabella Huang, Lynn H. Fetcinko, Harrison Martel, Dmitry Kisselev, Harrison Gu, David G. Kobobel, Emily Song, Ariadne Garcia Reyes, Malleeka T. Suy, Khanh Nguyen, Ariana J Hampton, Jack Anderson, Mohak Prakash, Jeffrey Bohrer, Nathália Maria Afonso Silveira FRANCO, Ritvik Vudatha, Cynthia Sofía, Weili Lu, Nicolás A. Zepeda, Efe M. Balkanli, Luis Xu, Yangxi Li, Camille Sicat, Aditya Sinha, Amelie Sicat, Yue Fan, Khue Tran, Vanessa Yang, Yuxuan Xie, Zoey Hall, Soumya Khadye, Kimson Li, Sahithi Malleboyina, Yuhan Weng, Michael Iter, Britta De Pessemier, Jonathan Kirkland, Lucas Patel, Madison Ambre, Gail L. Ackermann, Antonio Gonzalez, Daniel T. McDonald, Amanda Birmingham, Eduard Flores Ventura, Sterling Wright, Julia M. Kelliher, Saurabh Mehta, Jack Gilbert, Chris Mungall, Pieter C. Dorrestein, Taichi A. Suzuki, Emiley A. Eloe‐Fadrosh, Rob D. Knight",
-      "journal": "iMeta",
-      "date": "2026-11-18",
-      "doi": "10.1002/imt2.70192",
-      "pmid": "43054892",
-      "type": "article",
-      "link": "https://doi.org/10.1002/imt2.70192",
-      "sdgs": [],
-      "citation": "Degregori S, Huang I, Fetcinko LH, Martel H, Kisselev D, Gu H, Kobobel DG, Song E, Reyes AG, Suy MT, Nguyen K, Hampton AJ, Anderson J, Prakash M, Bohrer J, Franco NM, Vudatha R, Sofia C, Lu W, Zepeda NA, Balkanli EM, Xu L, Li Y, Sicat C, Sinha A, Sicat A, Fan Y, Tran K, Yang V, Xie Y, Hall Z, Khadye S, Li K, Malleboyina S, Weng Y, Iter M, Pessemier B, Kirkland J, Patel L, Ambre M, Ackermann G, González A, McDonald D, Birmingham A, Ventura EF, Wright S, Kelliher J; Microbiome Metadata Crisis Consortium; Mehta S, Gilbert J, Mungall CJ, Dorrestein PC, Suzuki TA, Eloe-Fadrosh EA, Knight R. A decade-scale audit of microbiome AI-readiness. Imeta. 2026 Nov 18:e70192. doi: 10.1002/imt2.70192. Epub ahead of print. PMID: 43054892; PMCID: PMC13780379."
     },
     {
       "source": "pubmed",
