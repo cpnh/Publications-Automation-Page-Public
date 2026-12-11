@@ -1,7 +1,20 @@
 {
   "generated": "2026-12-11",
-  "count": 57,
+  "count": 58,
   "items": [
+    {
+      "source": "openalex",
+      "title": "High Prevalence of Soil-Transmitted Helminth Co-infections in Persons With Tuberculosis in South India",
+      "authors": "Prakash Babu Narasimhan, Komal Jain, Nonika Rajkumari, Madolyn Rose Dauphinais, Jasemina R Priyanga, Sana Shaikh, J Patel, Senbagavalli Prakash Babu, Chelsie Cintron, Meagan Karoly, Madeline E. Carwile, Anne Fan Liu, Kimberly Maloomian, Lindsey Mina Locks, Saurabh Mehta, Sonali Sarkar, Urvashi B Singh, Jerrold J. Ellner, Padmini Salgame, Scott Kirkland Heysell, Natasha S. Hochberg, Subitha Lakshminarayanan, Pranay Sinha",
+      "journal": "Clinical Infectious Diseases",
+      "date": "2026-12-01",
+      "doi": "10.1093/cid/ciag685",
+      "pmid": "43117174",
+      "type": "article",
+      "link": "https://doi.org/10.1093/cid/ciag685",
+      "sdgs": [],
+      "citation": "Narasimhan PB, Jain K, Rajkumari N, Dauphinais MR, R JP, Shaikh S, Patel J, Prakash Babu S, Cintron C, Karoly M, Carwile ME, Liu AF, Maloomian K, Locks LM, Mehta S, Sarkar S, Singh UB, Ellner JJ, Salgame P, Heysell SK, Hochberg NS, Lakshminarayanan S, Sinha P. High Prevalence of Soil-Transmitted Helminth Co-infections in Persons With Tuberculosis in South India. Clin Infect Dis. 2026 Dec 1:ciag685. doi: 10.1093/cid/ciag685. Epub ahead of print. PMID: 43117174."
+    },
     {
       "source": "openalex",
       "title": "Gut microbiome and functional biomarker responses to a zinc-biofortified maize intervention in rural Guatemala: a randomized pilot trial",
