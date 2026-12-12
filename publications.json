@@ -1,7 +1,20 @@
 {
-  "generated": "2026-12-11",
-  "count": 58,
+  "generated": "2026-12-12",
+  "count": 59,
   "items": [
+    {
+      "source": "openalex",
+      "title": "Taxation of ultra-processed food for reducing consumption and preventing obesity and related metabolic outcomes in the general population",
+      "authors": "Elizabeth Centeno‐Tablante, Giselle Balaciano, Veronica Sanguine, Ana Mena, Nitza Muniz, Damian Francis, Luis Gabriel Cuervo, Mirna P. Amaya, Srishti Sinha, Samantha Lee Huey, Patricia A. Cassano, Vanessa García-Larsen, Saurabh Mehta",
+      "journal": "Cochrane Database of Systematic Reviews",
+      "date": "2026-12-11",
+      "doi": "10.1002/14651858.cd016378",
+      "pmid": "43170466",
+      "type": "article",
+      "link": "https://doi.org/10.1002/14651858.cd016378",
+      "sdgs": [],
+      "citation": "Centeno-Tablante E, Balaciano G, Sanguine V, Mena A, Muniz N, Francis D, Cuervo LG, Amaya MP, Sinha S, Huey SL, Cassano P, Garcia-Larsen V, Mehta S. Taxation of ultra-processed food for reducing consumption and preventing obesity and related metabolic outcomes in the general population. Cochrane Database Syst Rev. 2026 Dec 11;12:CD016378. doi: 10.1002/14651858.CD016378. PMID: 43170466; PMCID: PMC13857409."
+    },
     {
       "source": "openalex",
       "title": "High Prevalence of Soil-Transmitted Helminth Co-infections in Persons With Tuberculosis in South India",
