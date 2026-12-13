@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-12",
-  "count": 59,
+  "generated": "2026-12-13",
+  "count": 60,
   "items": [
     {
       "source": "openalex",
@@ -13,7 +13,7 @@
       "type": "article",
       "link": "https://doi.org/10.1002/14651858.cd016378",
       "sdgs": [],
-      "citation": "Centeno-Tablante E, Balaciano G, Sanguine V, Mena A, Muniz N, Francis D, Cuervo LG, Amaya MP, Sinha S, Huey SL, Cassano P, Garcia-Larsen V, Mehta S. Taxation of ultra-processed food for reducing consumption and preventing obesity and related metabolic outcomes in the general population. Cochrane Database Syst Rev. 2026 Dec 11;12:CD016378. doi: 10.1002/14651858.CD016378. PMID: 43170466; PMCID: PMC13857409."
+      "citation": "Centeno-Tablante E, Balaciano G, Sanguine V, Mena A, Muniz N, Francis D, Cuervo LG, Amaya MP, Sinha S, Huey SL, Cassano P, Garcia-Larsen V, Mehta S. Taxation of ultra-processed food for reducing consumption and preventing obesity and related metabolic outcomes in the general population. Cochrane Database Syst Rev. 2026 Dec 11;12(12):CD016378. doi: 10.1002/14651858.CD016378. PMID: 43170466; PMCID: PMC13857409."
     },
     {
       "source": "openalex",
@@ -40,6 +40,19 @@
       "link": "https://doi.org/10.1038/s41522-026-01194-2",
       "sdgs": [],
       "citation": "Nagar EE, Jackson C, Adhnitasari AY, Glesener H, Mazariegos M, Bar H, Mehta S, Voth-Gaeddert LE, Tako E. Gut microbiome and functional biomarker responses to a zinc-biofortified maize intervention in rural Guatemala: a randomized pilot trial. npj Biofilms and Microbiomes. 2026 Dec 1. doi: 10.1038/s41522-026-01194-2."
+    },
+    {
+      "source": "openalex",
+      "title": "A decade‐scale audit of microbiome AI‐readiness",
+      "authors": "Samuel Degregori, Isabella Huang, Lynn H. Fetcinko, Harrison Martel, Dmitry Kisselev, Harrison Gu, David G. Kobobel, Emily Song, Ariadne Garcia Reyes, Malleeka T. Suy, Khanh Nguyen, Ariana J Hampton, Jack Anderson, Mohak Prakash, Jeffrey Bohrer, Nathália Maria Afonso Silveira FRANCO, Ritvik Vudatha, Cynthia Sofía, Weili Lu, Nicolás A. Zepeda, Efe M. Balkanli, Luis Xu, Yangxi Li, Camille Sicat, Aditya Sinha, Amelie Sicat, Yue Fan, Khue Tran, Vanessa Yang, Yuxuan Xie, Zoey Hall, Soumya Khadye, Kimson Li, Sahithi Malleboyina, Yuhan Weng, Michael Iter, Britta De Pessemier, Jonathan Kirkland, Lucas Patel, Madison Ambre, Gail L. Ackermann, Antonio Gonzalez, Daniel T. McDonald, Amanda Birmingham, Eduard Flores Ventura, Sterling Wright, Julia M. Kelliher, Saurabh Mehta, Jack Gilbert, Chris Mungall, Pieter C. Dorrestein, Taichi A. Suzuki, Emiley A. Eloe‐Fadrosh, Rob D. Knight",
+      "journal": "iMeta",
+      "date": "2026-11-18",
+      "doi": "10.1002/imt2.70192",
+      "pmid": "43054892",
+      "type": "article",
+      "link": "https://doi.org/10.1002/imt2.70192",
+      "sdgs": [],
+      "citation": "Degregori S, Huang I, Fetcinko LH, Martel H, Kisselev D, Gu H, Kobobel DG, Song E, Reyes AG, Suy MT, Nguyen K, Hampton AJ, Anderson J, Prakash M, Bohrer J, Franco NM, Vudatha R, Sofia C, Lu W, Zepeda NA, Balkanli EM, Xu L, Li Y, Sicat C, Sinha A, Sicat A, Fan Y, Tran K, Yang V, Xie Y, Hall Z, Khadye S, Li K, Malleboyina S, Weng Y, Iter M, Pessemier B, Kirkland J, Patel L, Ambre M, Ackermann G, González A, McDonald D, Birmingham A, Ventura EF, Wright S, Kelliher J; Microbiome Metadata Crisis Consortium; Mehta S, Gilbert J, Mungall CJ, Dorrestein PC, Suzuki TA, Eloe-Fadrosh EA, Knight R. A decade-scale audit of microbiome AI-readiness. Imeta. 2026 Nov 18:e70192. doi: 10.1002/imt2.70192. Epub ahead of print. PMID: 43054892; PMCID: PMC13780379."
     },
     {
       "source": "pubmed",
@@ -374,7 +387,7 @@
     {
       "source": "openalex",
       "title": "COVID-19 vaccination campaign, knowledge, and trust in Duran, Ecuador: a cross-sectional study",
-      "authors": "Andrea Orellana‐Manzano, Andrea C. Garcia‐Angulo, Fabricio Quinto, María Gabriela Munizaga, Carmen Matías De la Cruz, Fernanda Bertuccez Cordeiro, Diana Carvajal‐Aldaz, Carlos Ordóñez, Alfonso Daniel Silva Ochoa, Luz Valencia, María José Vizcaíno-Tumbaco, Fátima German Bermúdez, Sarada Ghosh, Derly Andrade-Molina, Elizabeth Centeno‐Tablante, Saurabh Mehta, Washington Bolivar Cardenas, Mercy Julia Borbor-Cordova",
+      "authors": "Andrea Orellana‐Manzano, Andrea C. Garcia‐Angulo, Fabricio Quinto, María Gabriela Munizaga, Carmen Matías De la Cruz, Fernanda Bertuccez Cordeiro, Diana Carvajal‐Aldaz, Carlos Ordóñez, Alfonso Daniel Silva Ochoa, Luz Valencia, María José Vizcaíno-Tumbaco, Fátima German Bermúdez, Sarada Ghosh, Derly Andrade-Molina, Elizabeth Centeno‐Tablante, Saurabh Mehta, Washington Bolivar Cardenas, Mercy J. Borbor‐Cordova",
       "journal": "Vaccine",
       "date": "2026-01-05",
       "doi": "10.1016/j.vaccine.2025.127867",
@@ -583,7 +596,7 @@
       "date": "2025-03-19",
       "doi": "10.1016/s2214-109x(25)00021-x",
       "pmid": "40120593",
-      "type": "article",
+      "type": "review",
       "link": "https://doi.org/10.1016/s2214-109x(25)00021-x",
       "sdgs": [
         2,
