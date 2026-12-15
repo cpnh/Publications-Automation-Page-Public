@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-14",
-  "count": 60,
+  "generated": "2026-12-15",
+  "count": 61,
   "items": [
     {
       "source": "openalex",
@@ -40,6 +40,19 @@
       "link": "https://doi.org/10.1038/s41522-026-01194-2",
       "sdgs": [],
       "citation": "Nagar EE, Jackson C, Adhnitasari AY, Glesener H, Mazariegos M, Bar H, Mehta S, Voth-Gaeddert LE, Tako E. Gut microbiome and functional biomarker responses to a zinc-biofortified maize intervention in rural Guatemala: a randomized pilot trial. npj Biofilms and Microbiomes. 2026 Dec 1. doi: 10.1038/s41522-026-01194-2."
+    },
+    {
+      "source": "pubmed",
+      "title": "Metabolic biomarkers and genetic assessment are required for the diagnosis of B12 deficiency due to malabsorption, in adult patients.",
+      "authors": "Rotaru I, Chéry C, Oussalah A, Finkelstein JL, Mehta S, Guéant-Rodriguez RM, Guéant JL",
+      "journal": "Clin Nutr",
+      "date": "2026-11-27",
+      "doi": "10.1016/j.clnu.2026.106865",
+      "pmid": "43186323",
+      "type": "article",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43186323/",
+      "sdgs": [],
+      "citation": "Rotaru I, Chéry C, Oussalah A, Finkelstein JL, Mehta S, Guéant-Rodriguez RM, Guéant JL. Metabolic biomarkers and genetic assessment are required for the diagnosis of B12 deficiency due to malabsorption, in adult patients. Clin Nutr. 2026 Nov 27;68:106865. doi: 10.1016/j.clnu.2026.106865. Epub ahead of print. PMID: 43186323."
     },
     {
       "source": "openalex",
