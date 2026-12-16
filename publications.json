@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15",
+  "generated": "2026-12-16",
   "count": 61,
   "items": [
     {
@@ -42,15 +42,15 @@
       "citation": "Nagar EE, Jackson C, Adhnitasari AY, Glesener H, Mazariegos M, Bar H, Mehta S, Voth-Gaeddert LE, Tako E. Gut microbiome and functional biomarker responses to a zinc-biofortified maize intervention in rural Guatemala: a randomized pilot trial. npj Biofilms and Microbiomes. 2026 Dec 1. doi: 10.1038/s41522-026-01194-2."
     },
     {
-      "source": "pubmed",
-      "title": "Metabolic biomarkers and genetic assessment are required for the diagnosis of B12 deficiency due to malabsorption, in adult patients.",
-      "authors": "Rotaru I, Chéry C, Oussalah A, Finkelstein JL, Mehta S, Guéant-Rodriguez RM, Guéant JL",
-      "journal": "Clin Nutr",
+      "source": "openalex",
+      "title": "Metabolic biomarkers and genetic assessment are required for the diagnosis of B12 deficiency due to malabsorption, in adult patients",
+      "authors": "Irina Rotaru, Céline Chéry, Abderrahim Oussalah, Julia Leigh Finkelstein, Saurabh Mehta, Rosa‐Maria Guéant‐Rodriguez, Jean‐Louis Guéant",
+      "journal": "Clinical Nutrition",
       "date": "2026-11-27",
       "doi": "10.1016/j.clnu.2026.106865",
       "pmid": "43186323",
       "type": "article",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43186323/",
+      "link": "https://doi.org/10.1016/j.clnu.2026.106865",
       "sdgs": [],
       "citation": "Rotaru I, Chéry C, Oussalah A, Finkelstein JL, Mehta S, Guéant-Rodriguez RM, Guéant JL. Metabolic biomarkers and genetic assessment are required for the diagnosis of B12 deficiency due to malabsorption, in adult patients. Clin Nutr. 2026 Nov 27;68:106865. doi: 10.1016/j.clnu.2026.106865. Epub ahead of print. PMID: 43186323."
     },
@@ -112,14 +112,14 @@
       "source": "openalex",
       "title": "Nutrition and women's health: Nurses’ Health Study, 50 years and beyond",
       "authors": "Julia Leigh Finkelstein, Saurabh Mehta",
-      "journal": "The Lancet Obstetrics Gynaecology & Women s Health",
+      "journal": "The Lancet Obstetrics, Gynaecology, & Women's Health",
       "date": "2026-10-01",
       "doi": "10.1016/s3050-5038(26)00302-x",
       "pmid": null,
       "type": "article",
       "link": "https://doi.org/10.1016/s3050-5038(26)00302-x",
       "sdgs": [],
-      "citation": "Finkelstein JL, Mehta S. Nutrition and women's health: Nurses’ Health Study, 50 years and beyond. The Lancet Obstetrics Gynaecology & Women s Health. 2026 Oct 1;2(10):e851-e852. doi: 10.1016/s3050-5038(26)00302-x."
+      "citation": "Finkelstein JL, Mehta S. Nutrition and women's health: Nurses’ Health Study, 50 years and beyond. The Lancet Obstetrics, Gynaecology, & Women's Health. 2026 Oct 1;2(10):e851-e852. doi: 10.1016/s3050-5038(26)00302-x."
     },
     {
       "source": "openalex",
@@ -183,14 +183,14 @@
       "source": "openalex",
       "title": "Closing gaps in anaemia care through public–academic partnerships",
       "authors": "Saurabh Mehta, Antra Ganguly, Balaji Srinivasan, Bharati Kulkarni, Raghu Pullakhandam, Ravindranadh Palika, Tanica Lyngdoh, Samantha Lee Huey, David Erickson, Julia Leigh Finkelstein",
-      "journal": "The Lancet Obstetrics Gynaecology & Women s Health",
+      "journal": "The Lancet Obstetrics, Gynaecology, & Women's Health",
       "date": "2026-07-30",
       "doi": "10.1016/s3050-5038(26)00214-1",
       "pmid": null,
       "type": "article",
       "link": "https://doi.org/10.1016/s3050-5038(26)00214-1",
       "sdgs": [],
-      "citation": "Mehta S, Ganguly A, Srinivasan B, Kulkarni B, Pullakhandam R, Palika R, Lyngdoh T, Huey SL, Erickson D, Finkelstein JL. Closing gaps in anaemia care through public–academic partnerships. The Lancet Obstetrics Gynaecology & Women s Health. 2026 Jul 30;2(10):e856-e857. doi: 10.1016/s3050-5038(26)00214-1."
+      "citation": "Mehta S, Ganguly A, Srinivasan B, Kulkarni B, Pullakhandam R, Palika R, Lyngdoh T, Huey SL, Erickson D, Finkelstein JL. Closing gaps in anaemia care through public–academic partnerships. The Lancet Obstetrics, Gynaecology, & Women's Health. 2026 Jul 30;2(10):e856-e857. doi: 10.1016/s3050-5038(26)00214-1."
     },
     {
       "source": "openalex",
