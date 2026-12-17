@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16",
+  "generated": "2026-12-17",
   "count": 61,
   "items": [
     {
@@ -128,11 +128,11 @@
       "journal": "npj Science of Food",
       "date": "2026-09-04",
       "doi": "10.1038/s41538-026-01126-6",
-      "pmid": null,
+      "pmid": "43193517",
       "type": "article",
       "link": "https://doi.org/10.1038/s41538-026-01126-6",
       "sdgs": [],
-      "citation": "Noel A, Pincemaille J, Creta M, Carnero BA, Duca RC, Denis F, Burgart M, Rutledge DN, Habchi B, Mehta S, Guéant J, Grova N. Frequent EFSA regulation violation for wheat flours suggests stronger control and regulatory harmonization of production, milling and distribution. npj Science of Food. 2026 Sep 4. doi: 10.1038/s41538-026-01126-6."
+      "citation": "Noel A, Pincemaille J, Creta M, Arias Carnero B, Corneliu Duca R, Denis F, Burgart M, Rutledge DN, Habchi B, Mehta S, Guéant JL, Grova N. Frequent EFSA regulation violation for wheat flours suggests stronger control and regulatory harmonization of production, milling and distribution. NPJ Sci Food. 2026 Sep 4;10(1):452. doi: 10.1038/s41538-026-01126-6. PMID: 43193517; PMCID: PMC13873903."
     },
     {
       "source": "openalex",
