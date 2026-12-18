@@ -1,7 +1,20 @@
 {
-  "generated": "2026-12-17",
-  "count": 61,
+  "generated": "2026-12-18",
+  "count": 62,
   "items": [
+    {
+      "source": "openalex",
+      "title": "Development and evaluation of AI-assisted point-of-care technologies in low- and middle-income countries: An adaptive health needs assessment framework",
+      "authors": "Varun Mohan, Saurabh Mehta, Zaneta D’souza, Hani Rukh-E-Qamar, Melisa Eraslan, David Erickson, Nitika Pant Pai",
+      "journal": "PLoS Medicine",
+      "date": "2026-12-17",
+      "doi": "10.1371/journal.pmed.1005310",
+      "pmid": null,
+      "type": "article",
+      "link": "https://doi.org/10.1371/journal.pmed.1005310",
+      "sdgs": [],
+      "citation": "Mohan V, Mehta S, D’souza Z, Rukh-E-Qamar H, Eraslan M, Erickson D, Pai NP. Development and evaluation of AI-assisted point-of-care technologies in low- and middle-income countries: An adaptive health needs assessment framework. PLoS Medicine. 2026 Dec 17;23(12):e1005310-e1005310. doi: 10.1371/journal.pmed.1005310."
+    },
     {
       "source": "openalex",
       "title": "Taxation of ultra-processed food for reducing consumption and preventing obesity and related metabolic outcomes in the general population",
@@ -65,7 +78,7 @@
       "type": "article",
       "link": "https://doi.org/10.1002/imt2.70192",
       "sdgs": [],
-      "citation": "Degregori S, Huang I, Fetcinko LH, Martel H, Kisselev D, Gu H, Kobobel DG, Song E, Reyes AG, Suy MT, Nguyen K, Hampton AJ, Anderson J, Prakash M, Bohrer J, Franco NM, Vudatha R, Sofia C, Lu W, Zepeda NA, Balkanli EM, Xu L, Li Y, Sicat C, Sinha A, Sicat A, Fan Y, Tran K, Yang V, Xie Y, Hall Z, Khadye S, Li K, Malleboyina S, Weng Y, Iter M, Pessemier B, Kirkland J, Patel L, Ambre M, Ackermann G, González A, McDonald D, Birmingham A, Ventura EF, Wright S, Kelliher J; Microbiome Metadata Crisis Consortium; Mehta S, Gilbert J, Mungall CJ, Dorrestein PC, Suzuki TA, Eloe-Fadrosh EA, Knight R. A decade-scale audit of microbiome AI-readiness. Imeta. 2026 Nov 18:e70192. doi: 10.1002/imt2.70192. Epub ahead of print. PMID: 43054892; PMCID: PMC13780379."
+      "citation": "Degregori S, Huang I, Fetcinko LH, Martel H, Kisselev D, Gu H, Kobobel DG, Song E, Reyes AG, Suy MT, Nguyen K, Hampton AJ, Anderson J, Prakash M, Bohrer J, Franco NM, Vudatha R, Sofia C, Lu W, Zepeda NA, Balkanli EM, Xu L, Li Y, Sicat C, Sinha A, Sicat A, Fan Y, Tran K, Yang V, Xie Y, Hall Z, Khadye S, Li K, Malleboyina S, Weng Y, Iter M, Pessemier B, Kirkland J, Patel L, Ambre M, Ackermann G, González A, McDonald D, Birmingham A, Ventura EF, Wright S, Kelliher J; Microbiome Metadata Crisis Consortium; Mehta S, Gilbert J, Mungall CJ, Dorrestein PC, Suzuki TA, Eloe-Fadrosh EA, Knight R. A decade-scale audit of microbiome AI-readiness. Imeta. 2026 Nov 18;5(6):e70192. doi: 10.1002/imt2.70192. PMID: 43054892; PMCID: PMC13780379."
     },
     {
       "source": "pubmed",
