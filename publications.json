@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18",
+  "generated": "2026-12-19",
   "count": 62,
   "items": [
     {
@@ -9,11 +9,11 @@
       "journal": "PLoS Medicine",
       "date": "2026-12-17",
       "doi": "10.1371/journal.pmed.1005310",
-      "pmid": null,
+      "pmid": "43204638",
       "type": "article",
       "link": "https://doi.org/10.1371/journal.pmed.1005310",
       "sdgs": [],
-      "citation": "Mohan V, Mehta S, D’souza Z, Rukh-E-Qamar H, Eraslan M, Erickson D, Pai NP. Development and evaluation of AI-assisted point-of-care technologies in low- and middle-income countries: An adaptive health needs assessment framework. PLoS Medicine. 2026 Dec 17;23(12):e1005310-e1005310. doi: 10.1371/journal.pmed.1005310."
+      "citation": "Mohan V, Mehta S, D'souza Z, Rukh-E-Qamar H, Eraslan M, Erickson D, Pant Pai N. Development and evaluation of AI-assisted point-of-care technologies in low- and middle-income countries: An adaptive health needs assessment framework. PLoS Med. 2026 Dec 17;23(12):e1005310. doi: 10.1371/journal.pmed.1005310. PMID: 43204638; PMCID: PMC13880904."
     },
     {
       "source": "openalex",
@@ -70,7 +70,7 @@
     {
       "source": "openalex",
       "title": "A decade‐scale audit of microbiome AI‐readiness",
-      "authors": "Samuel Degregori, Isabella Huang, Lynn H. Fetcinko, Harrison Martel, Dmitry Kisselev, Harrison Gu, David G. Kobobel, Emily Song, Ariadne Garcia Reyes, Malleeka T. Suy, Khanh Nguyen, Ariana J Hampton, Jack Anderson, Mohak Prakash, Jeffrey Bohrer, Nathália Maria Afonso Silveira FRANCO, Ritvik Vudatha, Cynthia Sofía, Weili Lu, Nicolás A. Zepeda, Efe M. Balkanli, Luis Xu, Yangxi Li, Camille Sicat, Aditya Sinha, Amelie Sicat, Yue Fan, Khue Tran, Vanessa Yang, Yuxuan Xie, Zoey Hall, Soumya Khadye, Kimson Li, Sahithi Malleboyina, Yuhan Weng, Michael Iter, Britta De Pessemier, Jonathan Kirkland, Lucas Patel, Madison Ambre, Gail L. Ackermann, Antonio Gonzalez, Daniel T. McDonald, Amanda Birmingham, Eduard Flores Ventura, Sterling Wright, Julia M. Kelliher, Saurabh Mehta, Jack Gilbert, Chris Mungall, Pieter C. Dorrestein, Taichi A. Suzuki, Emiley A. Eloe‐Fadrosh, Rob D. Knight",
+      "authors": "Samuel Degregori, Isabella Huang, Lynn H. Fetcinko, Harrison Martel, Dmitry Kisselev, Harrison Gu, David G. Kobobel, Emily Song, Ariadne Garcia Reyes, Malleeka T. Suy, Khanh Nguyen, Ariana J Hampton, Jack Anderson, Mohak Prakash, Jeffrey Bohrer, Nathália Maria Afonso Silveira FRANCO, Ritvik Vudatha, Cynthia Sofía, Weili Lu, Nicolás A. Zepeda, Efe M. Balkanli, Luis Xu, Yangxi Li, Camille Sicat, Aditya Sinha, Amelie Sicat, Yue Fan, Khue Tran, Vanessa Yang, Yuxuan Xie, Zoey Hall, Soumya Khadye, Kimson Li, Sahithi Malleboyina, Yuhan Weng, Michael Iter, Britta De Pessemier, Jonathan Kirkland, Lucas Patel, Madison Ambre, Gail L. Ackermann, Antonio Gonzalez, Daniel T. McDonald, Amanda Birmingham, Eduard Flores Ventura, Sterling Wright, Julia Mae Kelliher, Saurabh Mehta, Jack Gilbert, Chris Mungall, Pieter C. Dorrestein, Taichi A. Suzuki, Emiley A. Eloe‐Fadrosh, Rob D. Knight",
       "journal": "iMeta",
       "date": "2026-11-18",
       "doi": "10.1002/imt2.70192",
@@ -428,7 +428,7 @@
     {
       "source": "openalex",
       "title": "The agri-food market globalization decreases food safety in the European union",
-      "authors": "Jean‐Louis Guéant, Charles Henri Malbert, Alexis Noel, Saurabh Mehta, Nathalie Grova, Éric Lichtfouse",
+      "authors": "Jean‐Louis Guéant, Charles‐Henri Malbert, Alexis Noel, Saurabh Mehta, Nathalie Grova, Éric Lichtfouse",
       "journal": "Environmental Chemistry Letters",
       "date": "2025-12-27",
       "doi": "10.1007/s10311-025-01893-w",
@@ -436,7 +436,7 @@
       "type": "editorial",
       "link": "https://doi.org/10.1007/s10311-025-01893-w",
       "sdgs": [],
-      "citation": "Guéant J, Malbert CH, Noel A, Mehta S, Grova N, Lichtfouse É. The agri-food market globalization decreases food safety in the European union. Environmental Chemistry Letters. 2025 Dec 27;24(3):403-406. doi: 10.1007/s10311-025-01893-w."
+      "citation": "Guéant J, Malbert C, Noel A, Mehta S, Grova N, Lichtfouse É. The agri-food market globalization decreases food safety in the European union. Environmental Chemistry Letters. 2025 Dec 27;24(3):403-406. doi: 10.1007/s10311-025-01893-w."
     },
     {
       "source": "openalex",
