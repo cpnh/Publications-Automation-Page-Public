@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20",
+  "generated": "2026-12-21",
   "count": 62,
   "items": [
     {
@@ -25,7 +25,9 @@
       "pmid": "43170466",
       "type": "article",
       "link": "https://doi.org/10.1002/14651858.cd016378",
-      "sdgs": [],
+      "sdgs": [
+        3
+      ],
       "citation": "Centeno-Tablante E, Balaciano G, Sanguine V, Mena A, Muniz N, Francis D, Cuervo LG, Amaya MP, Sinha S, Huey SL, Cassano P, Garcia-Larsen V, Mehta S. Taxation of ultra-processed food for reducing consumption and preventing obesity and related metabolic outcomes in the general population. Cochrane Database Syst Rev. 2026 Dec 11;12(12):CD016378. doi: 10.1002/14651858.CD016378. PMID: 43170466; PMCID: PMC13857409."
     },
     {
@@ -456,7 +458,7 @@
     {
       "source": "openalex",
       "title": "Dengue virus infection in children: Serum lipidomics profiling for biomarker discovery",
-      "authors": "Ricardo E Correa Fierro, Noroska Gabriela Mogollón Salazar, Washington Bolivar Cardenas, Evencio Joel Medina‐Villamizar, Jefferson V. Pastuña‐Fasso, Melanie Ashley Ochoa-Ocampo, Giovanna Morán-Marcillo, Mary Ernestina Regato Arrata, Mildred Zambrano, Joyce Andrade, Juan Chang, Saurabh Mehta, Fernanda Bertuccez Cordeiro",
+      "authors": "Ricardo E Correa Fierro, Noroska G.S. Mogollón, Washington Bolivar Cardenas, Evencio Joel Medina‐Villamizar, Jefferson V. Pastuña‐Fasso, Melanie Ashley Ochoa-Ocampo, Giovanna Morán-Marcillo, Mary Ernestina Regato Arrata, Mildred Zambrano, Joyce Andrade, Juan Chang, Saurabh Mehta, Fernanda Bertuccez Cordeiro",
       "journal": "PLoS neglected tropical diseases",
       "date": "2025-11-24",
       "doi": "10.1371/journal.pntd.0013691",
