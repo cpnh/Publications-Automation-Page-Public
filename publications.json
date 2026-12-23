@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "count": 62,
   "items": [
     {
@@ -486,7 +486,7 @@
     {
       "source": "openalex",
       "title": "Application of an Ecological Approach to Assessment of Nutrition in School-Aged Children—A Report from the “Biomarkers of Nutrition for Development: Knowledge Indicating Dietary Sufficiency (BOND-KIDS)” Project Working Group 3",
-      "authors": "Saurabh Mehta, Lindsay H. Allen, Regan Lucas Bailey, Carol J. Boushey, Christopher Duggan, Scott E. Crouter, Reina Engle‐Stone, Shah Mohammad Fahim, Kimberlea Gibbs, Erika Hernández, Samantha Lee Huey, Victor Ochieng Owino, Elizabeth Leah Prado, Gabriela V. Proaño, Jennifer S. Savage, Alison Leah Steiber, Babette S. Zemel, Daniel J. Raiten",
+      "authors": "Saurabh Mehta, Lindsay H. Allen, Regan Lucas Bailey, Carol Jo Boushey, Christopher Duggan, Scott E. Crouter, Reina Engle‐Stone, Shah Mohammad Fahim, Kimberlea Gibbs, Erika Hernández, Samantha Lee Huey, Victor Ochieng Owino, Elizabeth Leah Prado, Gabriela V. Proaño, Jennifer S. Savage, Alison Leah Steiber, Babette S. Zemel, Daniel J. Raiten",
       "journal": "Journal of Nutrition",
       "date": "2025-10-30",
       "doi": "10.1016/j.tjnut.2025.10.030",
@@ -619,7 +619,7 @@
     {
       "source": "openalex",
       "title": "A roadmap for integrating nutritional assessment, counselling, and support into the care of people with tuberculosis",
-      "authors": "Pranay Sinha, Madhavi Bhargava, Madeline E. Carwile, Madolyn Rose Dauphinais, Phumeza Tisile, Chelsie Cintron, Lindsey Mina Locks, Janika Hauser, Matt Oliver, Scott Kirkland Heysell, Saurabh Mehta, Julia Leigh Finkelstein, Kobto G. Koura, J. Peter Cegielski, Rein M G J Houben, Christopher Finn McQuaid, Anurag Bhargava",
+      "authors": "Pranay Sinha, Madhavi Bhargava, Madeline E. Carwile, Madolyn Rose Dauphinais, Phumeza Tisile, Chelsie Cintron, Lindsey Mina Locks, Janika Hauser, Matt Oliver, Scott Kirkland Heysell, Saurabh Mehta, Julia Leigh Finkelstein, Kobto Ghislain Koura, J. Peter Cegielski, Rein M G J Houben, Christopher Finn McQuaid, Anurag Bhargava",
       "journal": "The Lancet Global Health",
       "date": "2025-03-19",
       "doi": "10.1016/s2214-109x(25)00021-x",
@@ -842,7 +842,7 @@
     {
       "source": "openalex",
       "title": "Nutritionally acquired immunodeficiency must be addressed with the same urgency as HIV to end tuberculosis",
-      "authors": "Madolyn Rose Dauphinais, Kobto G. Koura, Prakash Babu Narasimhan, Saurabh Mehta, Julia Leigh Finkelstein, Scott Kirkland Heysell, Pranay Sinha",
+      "authors": "Madolyn Rose Dauphinais, Kobto Ghislain Koura, Prakash Babu Narasimhan, Saurabh Mehta, Julia Leigh Finkelstein, Scott Kirkland Heysell, Pranay Sinha",
       "journal": "BMC Global and Public Health",
       "date": "2024-01-12",
       "doi": "10.1186/s44263-023-00035-0",
