@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24",
+  "generated": "2026-12-25",
   "count": 62,
   "items": [
     {
@@ -146,7 +146,9 @@
       "pmid": "43193517",
       "type": "article",
       "link": "https://doi.org/10.1038/s41538-026-01126-6",
-      "sdgs": [],
+      "sdgs": [
+        2
+      ],
       "citation": "Noel A, Pincemaille J, Creta M, Arias Carnero B, Corneliu Duca R, Denis F, Burgart M, Rutledge DN, Habchi B, Mehta S, Guéant JL, Grova N. Frequent EFSA regulation violation for wheat flours suggests stronger control and regulatory harmonization of production, milling and distribution. NPJ Sci Food. 2026 Sep 4;10(1):452. doi: 10.1038/s41538-026-01126-6. PMID: 43193517; PMCID: PMC13873903."
     },
     {
